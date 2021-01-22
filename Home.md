@@ -4,6 +4,7 @@ Version tracking:
 
 0.0.1 >>> \
 Call: `antsMultivariateTemplateConstruction.sh -d 3 -o "${OutDir}/${projectName}Template_" -n 0 -c 2 -j 2 ${OutDir}/tmp_subjlist.csv`
+
 0.0.2 >>> \
 Call: `antsMultivariateTemplateConstruction.sh -d 3 -o "${OutDir}/${projectName}Template_" -n 0 -i 10 -r 1 -c 2 -j 2 -y 0 ${OutDir}/tmp_subjlist.csv`
 
