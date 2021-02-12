@@ -33,3 +33,13 @@ Call: `antsMultivariateTemplateConstruction2.sh -d 3 -o "${OutDir}/${projectName
 
 0.0.14 >>> Utilize ants_generate_iterations.py, set up parallel computation, reduce the step size, reduce the CC radius, and pad the MNI template \
 Call: `antsMultivariateTemplateConstruction2.sh -d 3 -o ${OutDir}/${projectName}Template_ -n 0 -i 5 -c 2 -j 16 -g .15 -m CC[3] -q 500x500x500x500x500x500x500x500x500x500x500x500x500x500x500x500x225x75x25,1e-6,10 -f 8x8x8x8x8x8x8x8x8x8x8x8x7x6x5x4x3x2x1 -s 8.057374066034377x7.6320909504467975x7.206734452718699x6.781290764178728x6.355742375591618x5.930066746813941x5.5042343571715975x5.078205771322212x4.651927085986457x4.225322606736783x3.798282560433022x3.370641399941647x2.942137020149432x2.5123277660148595x2.0804050381276458x1.6447045940431997x1.2011224087864498x0.735534255037358x0.0mm -z ${OutDir}/MNI-1x1x1Head_pad.nii.gz ${OutDir}/tmp_subjlist.csv`
+
+0.0.21 >>> Utilize ants_generate_iterations.py, set up parallel computation, reduce the step size, reduce the CC radius, and pad the MNI template \
+Call: `antsMultivariateTemplateConstruction2.sh -d 3 -o "${OutDir}/${projectName}Template_" \
+  -n 0 -i 5 -c 2 -j 16 -g .15 -m CC[3] -q 120x120x100x40 ${iterinfo} \
+  -z ${OutDir}/MNI-1x1x1Head_pad.nii.gz ${OutDir}/tmp_subjlist.csv`
+
+0.0.22
+Call: `antsMultivariateTemplateConstruction2.sh -d 3 -o "${OutDir}/${projectName}Template_" \
+  -n 0 -i 5 -c 2 -j 16 -g .1 -m CC[2] -q 120x120x100x80 ${iterinfo} \
+  -z ${OutDir}/MNI-1x1x1Head_pad.nii.gz ${OutDir}/tmp_subjlist.csv`
